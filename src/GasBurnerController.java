@@ -10,25 +10,20 @@ public class GasBurnerController implements TemperatureObserver {
     public void update(double temperature) {
         if (!burnerOn && temperature < TURN_ON_TEMPERATURE - HYSTERESIS) {
             turnOn(temperature);
-        } else if (burnerOn && temperature > TURN_OFF_TEMPERATURE + HYSTERESIS) {
+        }
+        else if (burnerOn && temperature > TURN_OFF_TEMPERATURE + HYSTERESIS) {
             turnOff(temperature);
         }
     }
 
     private void turnOn(double temperature) {
         burnerOn = true;
-        System.out.printf(
-                "Температура: %.2f °C -> ГАЗОВАЯ ГОРЕЛКА ВКЛЮЧЕНА%n",
-                temperature
-        );
+        System.out.printf("Температура: %.2f °C -> ГАЗОВАЯ ГОРЕЛКА ВКЛЮЧЕНА%n", temperature);
     }
 
     private void turnOff(double temperature) {
         burnerOn = false;
-        System.out.printf(
-                "Температура: %.2f °C -> ГАЗОВАЯ ГОРЕЛКА ОТКЛЮЧЕНА%n",
-                temperature
-        );
+        System.out.printf("Температура: %.2f °C -> ГАЗОВАЯ ГОРЕЛКА ОТКЛЮЧЕНА%n", temperature);
     }
 
     public boolean isBurnerOn() {

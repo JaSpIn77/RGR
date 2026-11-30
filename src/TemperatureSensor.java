@@ -7,13 +7,16 @@ public class TemperatureSensor {
     private final List<TemperatureObserver> observers = new ArrayList<>();
     private final Random random = new Random();
 
+
+
+
     private double temperature;
     private final double minTemperature;
     private final double maxTemperature;
 
-    public TemperatureSensor(double initialTemperature,
-                             double minTemperature,
-                             double maxTemperature) {
+
+
+    public TemperatureSensor(double initialTemperature, double minTemperature, double maxTemperature) {
         this.temperature = initialTemperature;
         this.minTemperature = minTemperature;
         this.maxTemperature = maxTemperature;
@@ -39,7 +42,8 @@ public class TemperatureSensor {
 
         if (temperature < minTemperature) {
             temperature = minTemperature;
-        } else if (temperature > maxTemperature) {
+        }
+        else if (temperature > maxTemperature) {
             temperature = maxTemperature;
         }
 
