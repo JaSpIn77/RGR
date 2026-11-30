@@ -9,13 +9,13 @@ public class Main {
         sensor.addObserver(burnerController);
         sensor.addObserver(display);
 
-        System.out.println("Начало моделирования работы газовой горелки");
+        System.out.println("Начало  работы газовой горелки");
 
         for (int i = 0; i < 30; i++) {
             sensor.measureTemperature();
             Thread.sleep(500);
         }
 
-        System.out.println("Моделирование завершено");
+        System.out.println("Работа завершена");
     }
 }
