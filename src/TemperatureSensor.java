@@ -5,15 +5,12 @@ import java.util.Random;
 public class TemperatureSensor {
 
     private final List<TemperatureObserver> observers = new ArrayList<>();
+
     private final Random random = new Random();
-
-
-
 
     private double temperature;
     private final double minTemperature;
     private final double maxTemperature;
-
 
 
     public TemperatureSensor(double initialTemperature, double minTemperature, double maxTemperature) {
@@ -34,7 +31,6 @@ public class TemperatureSensor {
         return temperature;
     }
 
-    // Изменение температуры — случайный процесс
     public void measureTemperature() {
         double change = (random.nextDouble() * 2 - 1) * 1.5;
 
