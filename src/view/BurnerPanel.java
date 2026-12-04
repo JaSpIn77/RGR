@@ -1,3 +1,8 @@
+package view;
+
+import controller.GasBurnerController;
+import model.TemperatureObserver;
+
 import javax.swing.JPanel;
 import java.awt.Color;
 import java.awt.Dimension;

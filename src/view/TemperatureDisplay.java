@@ -1,3 +1,7 @@
+package view;
+
+import model.TemperatureObserver;
+
 public class TemperatureDisplay implements TemperatureObserver {
 
     @Override

@@ -1,3 +1,7 @@
+package view;
+
+import model.TemperatureSensor;
+
 import javax.swing.BorderFactory;
 import javax.swing.JButton;
 import javax.swing.JFrame;

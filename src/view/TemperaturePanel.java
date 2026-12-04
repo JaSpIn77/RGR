@@ -1,3 +1,7 @@
+package view;
+
+import model.TemperatureObserver;
+
 import javax.swing.BorderFactory;
 import javax.swing.JLabel;
 import javax.swing.JPanel;

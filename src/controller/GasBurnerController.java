@@ -1,3 +1,7 @@
+package controller;
+import model.TemperatureObserver;
+
+
 public class GasBurnerController implements TemperatureObserver {
 
     private static final double TURN_ON_TEMPERATURE = 20.0;

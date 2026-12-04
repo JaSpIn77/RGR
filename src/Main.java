@@ -1,3 +1,10 @@
+import controller.GasBurnerController;
+import model.TemperatureSensor;
+import view.BurnerPanel;
+import view.MainWindow;
+import view.TemperatureDisplay;
+import view.TemperaturePanel;
+
 import javax.swing.SwingUtilities;
 import javax.swing.UIManager;
 
